@@ -1,0 +1,5 @@
+{"id": 1, "user": {"name": "Alice", "email": "alice@example.com"}, "tags": ["admin", "active"], "score": 95}
+{"id": 2, "user": {"name": "Bob"}, "tags": ["user"], "premium": true}
+{"id": 3, "user": {"name": "Charlie", "email": "charlie@example.com", "age": 30}, "tags": ["user", "premium", "verified"]}
+{"id": 4, "user": {"name": "Diana", "email": "diana@example.com"}, "tags": ["moderator", "active"]}
+{"id": 5, "user": {"name": "Eve"}, "score": 88, "premium": false}
